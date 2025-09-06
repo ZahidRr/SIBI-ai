@@ -1,0 +1,96 @@
+/* src/styles/landingPage.css */
+
+.landing-page {
+  height: 100vh;
+  background-image: url('../../public/images/background.png');
+  background-size: cover;
+  background-position: center;
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+  box-sizing: border-box;
+}
+
+.content {
+  text-align: center;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  width: 100%;
+  max-width: 950px; 
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.text-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+h1 {
+  font-size: 2.5em;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 10px; 
+  align-items: center;
+  text-shadow: 0px 1px 3px rgba(255, 255, 255, 0.7); 
+}
+
+p {
+  font-size: 1.2em;
+  margin-top: 0;
+  margin-bottom: 20px; 
+  text-shadow: 0px 1px 3px rgba(255, 255, 255, 0.7); 
+}
+
+.button-container {
+  margin-top: 0;
+  margin-left: -8px;
+  margin-bottom: 0;
+}
+
+.btn {
+  font-size: 1.2em;
+  padding: 13px 22px;
+  margin: 0 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.btn-primary {
+  background-color: black;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #333;
+}
+
+.btn-secondary {
+  background-color: white;
+  color: black;
+  border: 1.5px solid black;
+}
+
+.btn-secondary:hover {
+  background-color: #f2f2f2; 
+  color: #333;
+}
+
+.image-container {
+  width: 100%;
+  max-width: 950px;
+  height: 400px; 
+  background-image: url('../../public/images/signlanguage.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-top: 50px; 
+  border-radius: 10px;
+}

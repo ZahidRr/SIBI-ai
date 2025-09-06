@@ -1,0 +1,36 @@
+/* src/App.css */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #fcf8f0;
+}
+
+/* Hilangkan scroll */
+html, body {
+  overflow: hidden; 
+  height: 100%;
+}
+
+.landing-page,
+.learn-page,
+.get-started-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+  /* Tambahkan padding atas sebesar 120px */
+  padding-top: 100px; 
+  
+  /* Tambahkan padding bawah agar konten tidak terlalu mepet ke bawah */
+  padding-bottom: 73px;
+  
+  padding-left: 20px;
+  padding-right: 20px;
+  box-sizing: border-box;
+}
